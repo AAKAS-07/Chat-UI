@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Chat UI</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="h-screen w-screen bg-gray-100 overflow-hidden">
+
+<div class="flex h-full w-full bg-white">
+
+  <!-- LEFT SIDEBAR -->
+  <aside class="w-80 bg-gray-50 border-r flex flex-col">
+
+    <!-- User -->
+    <div class="p-5 flex items-center gap-3 border-b">
+      <div>
+        <p class="text-3xl text-blue-900">Chats</p>
+      </div>
+    </div>
+
+    <!-- Search -->
+    <div class="p-4">
+      <input
+        type="text"
+        placeholder="Search here..."
+        class="w-full rounded-full px-4 py-2 text-sm border bg-white focus:outline-none focus:ring-2 focus:ring-blue-400"
+      />
+    </div>
+
+    <!-- Contacts -->
+    <div class="flex-1 overflow-y-auto">
+
+      <!-- Active Contact -->
+      <div class="px-5 py-4 flex items-center gap-3 bg-blue-50 cursor-pointer">
+        <div class="w-10 h-10 rounded-full bg-blue-500 text-white flex items-center justify-center">
+          A
+        </div>
+        <div class="flex-1">
+          <p class="font-medium">Aswin N</p>
+          <p class="text-xs text-gray-500">Are you available tomorrow?</p>
+        </div>
+        <span class="text-xs text-blue-500 font-medium">Typing…</span>
+      </div>
+
+      <!-- Contact -->
+      <div class="px-5 py-4 flex items-center gap-3 hover:bg-gray-100 cursor-pointer">
+        <div class="w-10 h-10 rounded-full bg-purple-500 text-white flex items-center justify-center">
+          A
+        </div>
+        <div class="flex-1">
+          <p class="font-medium">Ajai Selvam M</p>
+          <p class="text-xs text-gray-500">Will do tomorrow</p>
+        </div>
+        <div class="flex flex-col items-end gap-1">
+          <span class="text-xs text-gray-400">30 mins ago</span>
+          <span class="bg-blue-500 text-white text-xs px-2 py-0.5 rounded-full">3</span>
+        </div>
+      </div>
+
+      <div class="px-5 py-4 flex items-center gap-3 hover:bg-gray-100 cursor-pointer">
+        <div class="w-10 h-10 rounded-full bg-green-500 text-white flex items-center justify-center">
+          B
+        </div>
+        <div class="flex-1">
+          <p class="font-medium">Bharatiras K</p>
+          <p class="text-xs text-gray-500">Will you start now?</p>
+        </div>
+        <span class="text-xs text-gray-400">1 hr ago</span>
+      </div>
+
+      <div class="px-5 py-4 flex items-center gap-3 hover:bg-gray-100 cursor-pointer">
+        <div class="w-10 h-10 rounded-full bg-indigo-500 text-white flex items-center justify-center">
+          J
+        </div>
+        <div class="flex-1">
+          <p class="font-medium">Jagajith M</p>
+          <p class="text-xs text-gray-500">Come to my home.</p>
+        </div>
+        <span class="text-xs text-gray-400">Yesterday</span>
+      </div>
+
+      <div class="px-5 py-4 flex items-center gap-3 hover:bg-gray-100 cursor-pointer">
+        <div class="w-10 h-10 rounded-full bg-teal-500 text-white flex items-center justify-center">
+          M
+        </div>
+        <div class="flex-1">
+          <p class="font-medium">Aathi Sathuguru M</p>
+          <p class="text-xs text-gray-500">Complete the task tomorrow!!</p>
+        </div>
+        <span class="text-xs text-gray-400">3 days ago</span>
+      </div>
+
+    </div>
+  </aside>
+
+  <!-- CHAT AREA -->
+  <section class="flex-1 flex flex-col">
+
+    <!-- Chat Header -->
+    <div class="px-6 py-4 border-b flex items-center gap-4">
+
+      <!-- Back Arrow -->
+      <button class="text-gray-600 hover:text-gray-800 text-xl">
+        ←
+      </button>
+
+      <!-- Initial -->
+      <div class="w-10 h-10 rounded-full bg-indigo-500 text-white flex items-center justify-center font-semibold">
+        A
+      </div>
+
+      <div class="flex-1">
+        <p class="font-semibold text-gray-800">Aswin N</p>
+        <p class="text-xs text-green-500">Online</p>
+      </div>
+
+    </div>
+
+    <!-- Messages -->
+    <div class="flex-1 overflow-y-auto px-6 py-6 bg-gray-50 space-y-5">
+
+      <div class="flex">
+        <div class="bg-blue-100 px-4 py-3 rounded-xl max-w-md text-sm">
+          Hi Aakas, have you got the project report pdf?
+        </div>
+      </div>
+
+      <div class="flex justify-end">
+        <div class="bg-blue-500 text-white px-4 py-3 rounded-xl max-w-md text-sm">
+          No, I did not get it.
+        </div>
+      </div>
+
+      <div class="flex">
+        <div class="bg-blue-100 px-4 py-3 rounded-xl max-w-md text-sm">
+          Ok, I will send it here. Please fill it today.
+        </div>
+      </div>
+
+      <div class="flex">
+        <div class="bg-blue-100 px-4 py-3 rounded-xl text-sm">
+          📄 project_report.pdf
+        </div>
+      </div>
+
+      <div class="flex justify-end">
+        <div class="bg-blue-500 text-white px-4 py-3 rounded-xl max-w-md text-sm">
+          Should I email it after filling?
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Input -->
+    <div class="px-6 py-4 border-t bg-blue-50 flex items-center gap-3">
+      <input
+        type="text"
+        placeholder="Write something..."
+        class="flex-1 bg-white rounded-full px-5 py-3 text-sm border focus:outline-none focus:ring-2 focus:ring-blue-400"
+      />
+      <button class="bg-blue-500 text-white px-6 py-3 rounded-full hover:bg-blue-600 transition">
+        Send
+      </button>
+    </div>
+
+  </section>
+
+</div>
+
+</body>
+</html>
